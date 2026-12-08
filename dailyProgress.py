@@ -4,3 +4,4 @@ print("Exploring Python automation and strengthening my problem-solving skills."
 print("Building small projects consistently to strengthen my Python programming fundamentals.")
 print("Day 7: Exploring Python dictionaries, sets, and data manipulation!")
 print("Day 8: Practicing Python list comprehension and lambda functions!")
+print("Day 9: Building Python skills through exception handling and debugging!")
